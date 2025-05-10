@@ -1,5 +1,10 @@
 ## What Is A Passphrase?
 
+Weak passwords and passphrases are one of the most common flaws in computer
+security. But there are methods of generating passphrases that offer a better 
+way to create a strong, yet easy to remember, passphrase for use with encryption 
+and security programs.
+
 A passphrase is a sequence of words or characters used as a password to secure
 access to a system, device, or account. Unlike traditional passwords, which are
 typically short and contain a combination of letters, numbers, and symbols,
