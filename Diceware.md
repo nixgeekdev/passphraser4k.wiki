@@ -52,3 +52,56 @@ passwords without relying on complex algorithms or specialized software. It
 empowers individuals to take control of their online security by generating
 passwords that are resistant to common cracking techniques.
 
+### Using Diceware
+
+To use the Diceware list you will need one or more ordinary, six-sided dice. Dice 
+come with many board games and are sold separately at toy, hobby, and magic 
+stores, as well as online. You can purchase a set of five casino-grade dice 
+online from Amazon.com or Ebay.com for about $13, but they are overkill for this 
+purpose. 
+
+Here's a step-by-step guide on how to use the diceware method to generate secure
+and memorable passphrase:
+
+1. **Generate a Diceware word list:** Obtain a copy of the Diceware word list, which
+   consists of a set of unique words associated with a five-digit number. The
+   original Diceware word list contains 7776 words. See [wordlists](wordlists.md)
+   for more information.
+2. **Prepare dice or a random number generator:** You'll need a way to generate
+   random numbers between 1 and 6 (inclusive). You can either use physical dice or
+   an online random number generator.
+3. **Decide on the desired password length:** Determine how long you want your
+   password to be in terms of the number of words. It is generally recommended to
+   use at least four to six words for a strong password.
+4. **Roll the dice (or generate random numbers):** Roll the dice or use a random
+   number generator to generate a five-digit number. Repeat this step as many times
+   as needed to match the desired password length.
+5. **Match the numbers to the word list:** Take each five-digit number you obtained
+   and look it up in the Diceware word list. Find the corresponding word associated
+   with that number.
+6. **Note down the words:** Write down each word you obtained from the word list.
+   This collection of words will form your diceware passphrase.
+7. **Combine the words:** Concatenate the words together to form your diceware
+   passphrase. You can add spaces or other characters between the words if allowed
+   by the system you're creating the password for.
+
+### Example
+
+Let's generate a diceware passphrase made up of four words.
+
+Roll the dice (or use a random number generator) four times and obtain the
+following results:
+
+- Roll 1: `3-6-2-1-4`
+- Roll 2: `2-5-4-3-1`
+- Roll 3: `1-4-6-5-2`
+- Roll 4: `6-2-1-5-3`
+
+Now, let's match these numbers to the Diceware word list:
+
+- Word 1: `dice` (corresponds to the number 36214)
+- Word 2: `charm` (corresponds to the number 25431)
+- Word 3: `ache` (corresponds to the number 14652)
+- Word 4: `oxide` (corresponds to the number 62153)
+
+Combining these words, our diceware passphrase is `dice charm ache oxide`.
