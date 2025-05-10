@@ -1,5 +1,3 @@
-## Wordlists
-
 A passphrase wordlist is a collection of words that are used in a
 passphrase generation method. The diceware method is a simple and effective way
 to generate strong, memorable passwords or passphrases using dice or other
