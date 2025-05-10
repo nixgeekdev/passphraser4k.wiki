@@ -105,3 +105,53 @@ Now, let's match these numbers to the Diceware word list:
 - Word 4: `oxide` (corresponds to the number 62153)
 
 Combining these words, our diceware passphrase is `dice charm ache oxide`.
+
+## Why Diceware?
+
+There are many different recommendations available on the Internet about how to 
+pick a passphrase. Some are good, a few are bad, but almost all require the 
+user to judge what will be hard for someone else to guess. Some give no 
+guidance on how to do that, others have you make complex mathematical 
+calculations. By contrast, the Diceware method of generating passphrases is:
+
+1. **Security**: Passphrases generated using the Diceware method have high
+   entropy, which means they have a large number of possible combinations. This
+   makes them resistant to brute-force attacks and significantly increases the
+   security of your accounts or systems. For the technically inclined, each word
+   in your Diceware passphrase yields 12.9 bits of entropy, the way passphrase
+   security is measured. A five word Diceware passphrase would have an entropy
+   of at least 64.6 bits; six words would have 77.5 bits, seven words 90.4 bits,
+   eight words 103.2 bits. Inserting a letter at random adds about 10 bits of
+   entropy.
+2. **Randomness**: The Diceware method relies on true randomness by using
+   physical dice rolls. It ensures that each word in the passphrase is selected
+   independently, making it difficult for attackers to predict or guess the
+   passphrase.
+3. **Ease of Verification**: Since the Diceware method uses a predefined word
+   list, it is easy to verify the strength and security of the generated
+   passphrase. By cross-referencing the words with the original word list, you can
+   ensure that each word is correctly chosen and hasn't been tampered with.
+4. **Memorability**: Diceware passphrases are designed to be memorable. By using
+   common words from the word list, it becomes easier for users to remember their
+   passphrases without resorting to writing them down or relying on password
+   managers. This reduces the risk of passphrases being forgotten or lost.
+5. **Simplicity**: The Diceware method is straightforward and easy to
+   understand. All you need are dice, a word list, and the ability to follow the
+   instructions. There is no complex software or cryptographic algorithms
+   involved, making it accessible to a wide range of users.
+6. **Offline Generation**: Diceware passphrases can be generated entirely
+   offline, eliminating the need for an internet connection or reliance on
+   online password generators. This can be particularly beneficial in situations
+   where you want to ensure the security and privacy of your passphrase
+   generation process.
+7. **Openness and Transparency**: The Diceware method is open and transparent.
+   The word list and the instructions for generating passphrases are freely
+   available and can be audited by security experts or the community at large.
+   This openness ensures trust and helps to verify the integrity of the method.
+
+It's important to note that while the Diceware method provides strong
+passphrases, the overall security of your accounts and systems also depends on
+other factors like protecting against phishing attacks, regularly updating
+software, and using two-factor authentication where possible.
+
+Spread the word about Diceware!
